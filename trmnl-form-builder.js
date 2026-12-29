@@ -134,6 +134,13 @@ class TRMLYamlForm extends HTMLElement {
 		  category: 'TEXT INPUT', name: 'Multi String', description: 'Comma-separated', 
 		  properties: ['default', 'placeholder', 'optional'] 
 		},
+		lat_lon: {
+		  category: 'TEXT INPUT', name: 'Location', description: 'Place search, saved as lat,lon',
+		  properties: [
+			{ key: 'default', placeholder: '33.7490,-84.3880', help: 'Comma-separated latitude and longitude.' },
+			'placeholder', 'optional'
+		  ]
+		},
 		text: { 
 		  category: 'TEXT INPUT', name: 'Text', description: 'Multi-line textarea', 
 		  properties: ['default', 'placeholder', 'rows', 'optional', 'conditional_validation'] 
